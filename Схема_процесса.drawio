@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" modified="2026-12-12T15:00:00.000Z" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="flowchart-bw" name="Схема процесса">
+    <mxGraphModel dx="1660" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="Регистрация заявки&#xa;Старт (1000)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#f2f2f2;strokeColor=#222222;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="25" y="287" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" value="Первичная проверка&#xa;specialist (1000 заявок)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="225" y="281" width="180" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="Проверка&#xa;пройдена?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="422" y="277" width="136" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="Согласование руководителем&#xa;manager (955 заявок)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="605" y="281" width="200" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="Решение&#xa;руковод.?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="832" y="277" width="136" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="t_rew" value="Доработка заявки&#xa;requester (156 заявок)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="525" y="84" width="200" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" value="Проверка бюджета&#xa;finance (911 заявок)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1007" y="281" width="175" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="Сумма&#xa;&gt;= 150 000?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1217" y="277" width="136" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="t_dir" value="Дополнительное согласование&#xa;director (209 заявок)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1335" y="84" width="200" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" value="Исполнение закупки&#xa;procurement (911 заявок)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1377" y="281" width="175" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="end_ok" value="Заявка выполнена&#xa;Конец: 911 (91.1%)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#f2f2f2;strokeColor=#222222;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1477" y="487" width="165" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="end_no" value="Заявка отклонена&#xa;Конец: 63 (6.3%)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#f2f2f2;strokeColor=#222222;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="577" y="487" width="165" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="end_cn" value="Заявка отменена&#xa;Конец: 26 (2.6%)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#f2f2f2;strokeColor=#222222;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="937" y="487" width="165" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="leg" value="Обозначения на схеме:&#xa;• Овал — начало и завершение процесса (process_started / process_completed)&#xa;• Прямоугольник — этап процесса с ролью исполнителя и числом заявок&#xa;• Ромб — развилка (выбор ветки по результату или сумме заявки)&#xa;• Сплошная стрелка — основной переход; пунктир — возврат на доработку / повторный отказ" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;fillColor=#fafafa;strokeColor=#cccccc;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="25" y="570" width="440" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="start" target="t1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="t1" target="d1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" value="Да (1129)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="d1" target="t2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="Нет (45)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="d1" target="end_no"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="t2" target="d2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" value="Да (911)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="d2" target="t3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" value="На доработку (174, макс. 2 раза)" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#222222;" edge="1" parent="1" source="d2" target="t_rew"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" value="После доработки (174)" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#222222;" edge="1" parent="1" source="t_rew" target="t1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" value="Отказ (18)" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#222222;" edge="1" parent="1" source="d2" target="end_no"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" value="Отмена (26)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="d2" target="end_cn"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="t3" target="d3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e12" value="Да (209)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="d3" target="t_dir"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e13" value="Нет (702)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="d3" target="t4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e14" value="Согласовано (209)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="t_dir" target="t4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e15" value="Выполнено (911)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#222222;" edge="1" parent="1" source="t4" target="end_ok"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
